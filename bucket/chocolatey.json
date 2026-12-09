@@ -1,11 +1,11 @@
 {
-    "version": "2.7.5",
+    "version": "1.4.9",
     "description": "Chocolatey. The package manager for Windows",
     "homepage": "https://chocolatey.org/",
     "license": "Apache-2.0",
     "changelog": "https://docs.chocolatey.org/en-us/choco/release-notes",
-    "url": "https://community.chocolatey.org/api/v2/package/chocolatey/2.7.5#/dl.7z",
-    "hash": "f86f99a18d236c2f99e6f67a20be7adc65c6c7756bf6cf3b43759e7ec0aa5839",
+    "url": "https://community.chocolatey.org/api/v2/package/chocolatey/1.4.9#/dl.7z",
+    "hash": "49257024c1622f6c21103859b17a35754d42a400822e4aa589038f0337d55f30",
     "bin": "tools/chocolateyInstall/choco.exe",
     "checkver": {
         "url": "https://github.com/chocolatey/choco/releases",
